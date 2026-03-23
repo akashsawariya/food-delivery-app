@@ -3,7 +3,7 @@ import { StyleSheet } from "react-native-unistyles";
 export const cardStyles = StyleSheet.create(({ colors, device, border }) => ({
     recommendedContainer: {
         marginTop: 25,
-        paddingLeft:10
+        paddingLeft: 10
     },
     mainPadding: {
         padding: 10

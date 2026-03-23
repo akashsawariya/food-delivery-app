@@ -83,7 +83,7 @@ export const foodStyles = StyleSheet.create(({ device, colors, border }) => ({
     },
     plusSmallIcon: {
         position: "absolute",
-        top: -1,
+        top: 5,
         right: 8
     },
     selectedContainer: {

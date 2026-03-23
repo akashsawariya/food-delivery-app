@@ -1,6 +1,6 @@
 import { Platform } from "react-native";
 import { RFValue } from "react-native-responsive-fontsize";
-import {StyleSheet } from "react-native-unistyles";
+import { StyleSheet } from "react-native-unistyles";
 
 export const modelStyles = StyleSheet.create(({ device, border, colors }) => ({
     headerContainer: {
@@ -8,6 +8,7 @@ export const modelStyles = StyleSheet.create(({ device, border, colors }) => ({
         alignItems: 'center',
         justifyContent: 'space-between',
         backgroundColor: colors.background,
+        // backgroundColor: "red",
         shadowOffset: { width: 1, height: 3 },
         shadowOpacity: 0.1,
         elevation: 5,

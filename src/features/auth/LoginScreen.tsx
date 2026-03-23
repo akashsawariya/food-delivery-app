@@ -81,8 +81,8 @@ const LoginScreen = () => {
 
         <BreakerText text="Log in or Sign up" />
         <PhoneInput
-          onBlur={() => {}}
-          onFocus={() => {}}
+          onBlur={() => { }}
+          onFocus={() => { }}
           value={phone}
           onChangeText={setPhone}
         />
@@ -123,3 +123,18 @@ const LoginScreen = () => {
 };
 
 export default LoginScreen;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
